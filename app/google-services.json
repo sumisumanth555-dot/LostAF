@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "605114820817",
+    "project_id": "lostaf-40063",
+    "storage_bucket": "lostaf-40063.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605114820817:android:27f44561b99b3e0347bdf0",
+        "android_client_info": {
+          "package_name": "com.lostaf.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGzxWzcEkUuZT8dADcrAhX5twJn_lSqZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

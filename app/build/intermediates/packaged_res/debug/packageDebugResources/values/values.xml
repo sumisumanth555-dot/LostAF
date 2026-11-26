@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">605114820817</string>
+    <string name="google_api_key" translatable="false">AIzaSyDGzxWzcEkUuZT8dADcrAhX5twJn_lSqZk</string>
+    <string name="google_app_id" translatable="false">1:605114820817:android:27f44561b99b3e0347bdf0</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDGzxWzcEkUuZT8dADcrAhX5twJn_lSqZk</string>
+    <string name="google_storage_bucket" translatable="false">lostaf-40063.firebasestorage.app</string>
+    <string name="project_id" translatable="false">lostaf-40063</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#A78BFA</item>
+        <item name="colorPrimaryVariant">#7C3AED</item>
+        <item name="colorSecondary">#C7F464</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#101014</item>
+        <item name="android:navigationBarColor">#101014</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
