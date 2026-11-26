@@ -32,6 +32,30 @@ LostAF is a campus-focused Lost and Found Android application that provides a ce
 
 
 
+\## 📸 App Screenshots
+
+
+
+<p align="center">
+
+&#x20; <img src="screenshots/home.jpg" width="220"/>
+
+&#x20; <img src="screenshots/report.jpg" width="220"/>
+
+</p>
+
+
+
+<p align="center">
+
+&#x20; <img src="screenshots/browse.jpg" width="220"/>
+
+&#x20; <img src="screenshots/items.jpg" width="220"/>
+
+</p>
+
+
+
 \## ✨ Features
 
 
